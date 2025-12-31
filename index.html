@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VoiceNav</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div id="modeOverlay">
+  <h1>Select Mode</h1>
+  <button onclick="setMode('blind')">Blind</button>
+  <button onclick="setMode('deaf')">Deaf</button>
+  <button onclick="setMode('dumb')">Dumb</button>
+</div>
+
+<h1>VoiceNav</h1>
+
+<div id="vision" class="card">
+  <h2>Vision (Blind Only)</h2>
+  <button onclick="openCamera()">Open Camera</button>
+</div>
+
+<div class="card">
+  <h2>Navigation</h2>
+  <input id="dest" placeholder="Destination">
+  <button onclick="navigate()">Navigate</button>
+  <div id="navResult"></div>
+</div>
+
+<div class="card">
+  <h2>Tasks</h2>
+  <input id="taskInput" placeholder="Task">
+  <button onclick="addTask()">Add</button>
+  <ul id="taskList"></ul>
+</div>
+
+<div class="card">
+  <h2>Weather & Time</h2>
+  <p id="time"></p>
+  <p id="weather">☀ Sunny</p>
+</div>
+
+<div class="card">
+  <h2>Productivity</h2>
+  <canvas id="chart"></canvas>
+  <p id="score"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  background: #0b1536;
+  color: white;
+  padding: 20px;
+}
+
+.card {
+  background: #111c44;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  font-size: 16px;
+}
+
+#modeOverlay {
+  position: fixed;
+  inset: 0;
+  background: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
